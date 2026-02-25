@@ -255,6 +255,6 @@ python etl_pipeline.py
 
 ## 👤 Author
 
-**Your Name**
+**N.G.A.Sai Karthik **
 - LinkedIn: [linkedin.com/in/saikarthik-nimmagadda]
-- Name: N.G.A.Sai Karthik 
+

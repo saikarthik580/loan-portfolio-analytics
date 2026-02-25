@@ -256,5 +256,5 @@ python etl_pipeline.py
 ## 👤 Author
 
 **Your Name**
-- LinkedIn: [your-linkedin-url]
-- Email: your-email@example.com
+- LinkedIn: [linkedin.com/in/saikarthik-nimmagadda]
+- Name: N.G.A.Sai Karthik 

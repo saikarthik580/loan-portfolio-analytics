@@ -1,0 +1,6 @@
+raw_data/payments_raw.csv
+raw_data/loans_raw.csv
+raw_data/borrowers_raw.csv
+portfolio_loans.pbix
+etl/etl_pipeline.log
+quarantine/

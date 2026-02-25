@@ -1,0 +1,7 @@
+code,name,type,min_tenure,max_tenure,min_rate,max_rate,fee_percent,secured,min_amount,max_amount,weight
+PL-001,Personal Loan - Salaried,Personal,12,60,10.5,18.0,1.5,False,50000,1500000,0.4
+PL-002,Personal Loan - Self Employed,Personal,12,48,12.0,22.0,2.0,False,100000,2000000,0.15
+CL-001,Consumer Durable Loan,Consumer,3,24,0.0,16.0,0.5,False,10000,500000,0.2
+VL-001,Two-Wheeler Loan,Vehicle,12,48,8.5,15.0,1.0,True,30000,300000,0.1
+SME-001,SME Business Loan,SME,12,60,14.0,24.0,2.5,False,500000,5000000,0.1
+GL-001,Gold Loan,Gold,3,24,7.0,12.0,0.5,True,20000,2500000,0.05
